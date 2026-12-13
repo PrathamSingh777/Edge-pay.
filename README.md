@@ -1,4 +1,4 @@
-# Easy Pay — Low-Network Hill-Station Payment System
+# Edge Pay — Low-Network Hill-Station Payment System
 
 A local-first Wi-Fi + Captive Portal + UPI payment system designed for hill-station shops and low-network areas.
 
