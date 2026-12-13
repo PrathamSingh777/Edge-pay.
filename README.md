@@ -1,3 +1,5 @@
+<img width="1470" height="956" alt="Screenshot 2026-12-13 at 9 41 09 PM" src="https://github.com/user-attachments/assets/a572d5f6-9251-4623-bc4d-96b4e01b39f0" />
+<img width="540" height="1200" alt="WhatsApp Image 2026-12-13 at 9 41 25 PM" src="https://github.com/user-attachments/assets/da6e2090-9971-4b1f-8297-38c40df50e30" />
 # Edge Pay — Low-Network Hill-Station Payment System
 
 A local-first Wi-Fi + Captive Portal + UPI payment system designed for hill-station shops and low-network areas.
